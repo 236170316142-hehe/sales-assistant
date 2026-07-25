@@ -1,0 +1,36 @@
+{
+  "name": "@sales-assistant/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@sales-assistant/shared": "0.1.0",
+    "@twilio/voice-sdk": "^2.18.3",
+    "framer-motion": "^10.12.16",
+    "next": "^15.4.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.5.0",
+    "ws": "^8.21.0"
+  },
+  "devDependencies": {
+    "@daily-co/daily-js": "^0.21.0",
+    "@tailwindcss/postcss": "^4.3.0",
+    "@types/node": "^22.15.3",
+    "@types/react": "^19.1.5",
+    "@types/react-dom": "^19.1.5",
+    "autoprefixer": "^10.5.0",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.6",
+    "jspdf": "^2.5.1",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^5.8.3"
+  }
+}

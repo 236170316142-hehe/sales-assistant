@@ -1,0 +1,19 @@
+{
+  "name": "sales-assistant",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n web,api -c cyan,green \"npm run dev --workspace @sales-assistant/web\" \"npm run dev --workspace @sales-assistant/api\"",
+    "build": "npm run build --workspace @sales-assistant/shared && npm run build --workspace @sales-assistant/api && npm run build --workspace @sales-assistant/web",
+    "lint": "npm run lint --workspace @sales-assistant/shared && npm run lint --workspace @sales-assistant/api && npm run lint --workspace @sales-assistant/web",
+    "typecheck": "npm run typecheck --workspace @sales-assistant/shared && npm run typecheck --workspace @sales-assistant/api && npm run typecheck --workspace @sales-assistant/web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "typescript": "^5.8.3"
+  }
+}

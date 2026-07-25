@@ -1,0 +1,14 @@
+node_modules
+.next
+dist
+coverage
+.env
+.env.local
+.DS_Store
+*.log
+data/
+tmp_post.js
+css_sample.txt
+page.html
+page_source.html
+render.json
